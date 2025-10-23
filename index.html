@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aldo Ai</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <button class="toggle-sidebar">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="sidebar">
+      <div class="sidebar-header">
+        <h3>Chat Menu</h3>
+      </div>
+
+      <div class="sidebar-content">
+        <button class="new-chat-btn">
+          <i class="fas fa-plus"></i>
+          New Chat
+        </button>
+
+        <div class="chat-list"></div>
+      </div>
+    </div>
+    <main class="main">
+      <section class="chat-container" aria-label="Chat">
+        <div class="messages" id="messages">
+          <!-- mensagens serão inseridas aqui -->
+          <div class="message system">
+            Olá, Meu nome é Aldo, como posso ajudar com suas finanças
+          </div>
+        </div>
+
+        <form class="chat-input-area" id="chatForm">
+          <input
+            id="chatInput"
+            type="text"
+            placeholder="Escreva uma mensagem..."
+            autocomplete="off"
+          />
+          <button type="submit" class="send-btn">
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
